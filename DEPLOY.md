@@ -12,7 +12,7 @@ This repository is configured for Render deployment using `render.yaml`.
 
 1. Push this repository to GitHub (already done).
 2. In Render, choose **New +** -> **Blueprint**.
-3. Connect your GitHub repo: `revurimanoj/form`.
+3. Connect your GitHub repo: `Likitha0320/form_spring`.
 4. Render will detect `render.yaml` and create two services:
    - `form-backend`
    - `form-frontend`
